@@ -1,7 +1,7 @@
 # Dongle LED did not blink when pairing was switched on
 
-User, 2026-12-04, Fedora (kernel 7.3.6, xone v0.3-62-gfb4e451): "[quote removed]"
-. They ran the Xbox Pairing shortcut (`xone-pair`), saw no
+Reported 2026-12-04, Fedora (kernel 7.3.6, xone v0.3-62-gfb4e451): the LED now blinks as
+expected, but a few hours earlier it did not. The user ran the Xbox Pairing shortcut (`xone-pair`), saw no
 blink, replugged the dongle, ran it again, still no blink. At 01:06 the same write to `pair`
 blinked and a controller paired.
 
